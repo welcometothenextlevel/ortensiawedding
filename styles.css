@@ -61,10 +61,26 @@ a {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--brown);
   font-family: "Cormorant Garamond", serif;
   font-size: 24px;
   font-style: italic;
-  color: var(--brown);
+  line-height: 1;
+}
+
+.brand-mark {
+  width: 36px;
+  height: 48px;
+  object-fit: contain;
+  object-position: center bottom;
+  flex: 0 0 auto;
+}
+
+.brand span {
+  transform: translateY(-1px);
 }
 
 .nav-links {
@@ -278,10 +294,14 @@ h1 {
 }
 
 .hero-silhouette {
-  width: 200px;
-  color: var(--white);
-  opacity: 0.15;
-  fill: currentColor;
+  width: 156px;
+  opacity: 0.32;
+}
+
+.hero-silhouette img {
+  width: 100%;
+  height: auto;
+  filter: brightness(0) invert(1);
 }
 
 .scroll-indicator {
@@ -604,11 +624,12 @@ blockquote cite {
   background: var(--white);
 }
 
-.silhouette-divider svg {
-  width: 60px;
-  color: var(--gold);
-  fill: currentColor;
-  opacity: 0.25;
+.divider-mark {
+  width: 72px;
+  height: 96px;
+  object-fit: contain;
+  object-position: center bottom;
+  opacity: 0.42;
 }
 
 .contact-grid {
@@ -705,19 +726,25 @@ blockquote cite {
   text-align: center;
 }
 
-.footer-silhouette {
-  width: 80px;
-  color: var(--white);
-  fill: currentColor;
-  opacity: 0.15;
-}
-
 .footer-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
   color: var(--white);
   font-family: "Cormorant Garamond", serif;
   font-size: 32px;
   font-style: italic;
   line-height: 1;
+}
+
+.footer-brand-mark {
+  width: 52px;
+  height: 68px;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: brightness(0) invert(1);
+  opacity: 0.82;
 }
 
 .footer p {
@@ -741,12 +768,6 @@ blockquote cite {
   font-weight: 300;
 }
 
-.svg-defs {
-  position: absolute;
-  width: 0;
-  height: 0;
-  overflow: hidden;
-}
 
 .reveal {
   opacity: 0;
